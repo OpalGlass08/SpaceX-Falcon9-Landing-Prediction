@@ -1,0 +1,265 @@
+{
+  "Launch sites": [
+    {
+      "Launch site": "CCAFS"
+    },
+    {
+      "Launch site": "CCSFS"
+    },
+    {
+      "Launch site": "Cape Canaveral"
+    },
+    {
+      "Launch site": "KSC"
+    },
+    {
+      "Launch site": "VAFB"
+    }
+  ],
+  "CCA records": [
+    {
+      "Flight No.": 1,
+      "Launch site": "CCAFS",
+      "Payload": "Dragon Spacecraft Qualification Unit"
+    },
+    {
+      "Flight No.": 2,
+      "Launch site": "CCAFS",
+      "Payload": "Dragon"
+    },
+    {
+      "Flight No.": 3,
+      "Launch site": "CCAFS",
+      "Payload": "Dragon"
+    },
+    {
+      "Flight No.": 4,
+      "Launch site": "CCAFS",
+      "Payload": "SpaceX CRS-1"
+    },
+    {
+      "Flight No.": 5,
+      "Launch site": "CCAFS",
+      "Payload": "SpaceX CRS-2"
+    }
+  ],
+  "NASA payload": [
+    {
+      "Customer": "NASA (COTS)\nNRO",
+      "Payload mass": "0"
+    },
+    {
+      "Customer": "NASA (COTS)",
+      "Payload mass": "525 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "4,700 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "4,877 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "2,296 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "2,216 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "2,395 kg"
+    },
+    {
+      "Customer": "USAF\nNASA\nNOAA",
+      "Payload mass": "570 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "1,898 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "1,952 kg"
+    },
+    {
+      "Customer": "NASA (LSP)\nNOAA\nCNES",
+      "Payload mass": "553 kg"
+    },
+    {
+      "Customer": "NASA (CRS)",
+      "Payload mass": "3,136 kg"
+    }
+  ],
+  "F9 v1.1": [
+    {
+      "Version Booster": "F9 v1.1B1003",
+      "Payload mass": "500 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "3,170 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "3,325 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "2,296 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "1,316 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "4,535 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "4,428 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "2,216 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "2,395 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "570 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "4,159 kg"
+    },
+    {
+      "Version Booster": "F9 v1.1",
+      "Payload mass": "1,898 kg"
+    }
+  ],
+  "First ground landing": [
+    {
+      "Date": "22 December 2015",
+      "Flight No.": 20
+    }
+  ],
+  "Outcomes": [
+    {
+      "outcome": "Failure",
+      "n": 1
+    },
+    {
+      "outcome": "Success",
+      "n": 32
+    },
+    {
+      "outcome": "Success\n",
+      "n": 88
+    }
+  ],
+  "Landing ranks": [
+    {
+      "Booster landing": "Success",
+      "n": 9
+    },
+    {
+      "Booster landing": "No attempt",
+      "n": 7
+    },
+    {
+      "Booster landing": "Failure",
+      "n": 6
+    },
+    {
+      "Booster landing": "No attempt\n",
+      "n": 3
+    },
+    {
+      "Booster landing": "Controlled",
+      "n": 3
+    },
+    {
+      "Booster landing": "Uncontrolled",
+      "n": 2
+    },
+    {
+      "Booster landing": "Precluded",
+      "n": 1
+    },
+    {
+      "Booster landing": "Failure ",
+      "n": 1
+    }
+  ],
+  "NASA payload total kg": 131738.0,
+  "F9 v1.1 mean kg": 2534.6666666666665,
+  "Max payload kg": 15600.0,
+  "Drone successful 4-6t": [
+    {
+      "Version Booster": "F9 FT",
+      "Payload mass": "4,696 kg"
+    },
+    {
+      "Version Booster": "F9 FT",
+      "Payload mass": "4,600 kg"
+    },
+    {
+      "Version Booster": "F9 FT\u267a",
+      "Payload mass": "5,300 kg"
+    },
+    {
+      "Version Booster": "F9 B4",
+      "Payload mass": "4,990 kg"
+    },
+    {
+      "Version Booster": "F9 FTB1031.2",
+      "Payload mass": "5,200 kg"
+    },
+    {
+      "Version Booster": "F9 B5B1046.2",
+      "Payload mass": "5,800 kg"
+    },
+    {
+      "Version Booster": "F9 B5B1047.2",
+      "Payload mass": "5,300 kg"
+    },
+    {
+      "Version Booster": "F9 B5B1048.3",
+      "Payload mass": "4,850 kg"
+    },
+    {
+      "Version Booster": "F9 B5B1051.2",
+      "Payload mass": "4,200 kg"
+    },
+    {
+      "Version Booster": "F9 B5",
+      "Payload mass": "4,311 kg"
+    },
+    {
+      "Version Booster": "F9 B5B1058.2",
+      "Payload mass": "5,000\u20136,000 kg"
+    },
+    {
+      "Version Booster": "F9 B5",
+      "Payload mass": "4,311 kg"
+    }
+  ],
+  "2015 failed landings": [
+    {
+      "Date": "10 January 2015",
+      "Version Booster": "F9 v1.1",
+      "Launch site": "Cape Canaveral"
+    },
+    {
+      "Date": "14 April 2015",
+      "Version Booster": "F9 v1.1",
+      "Launch site": "Cape Canaveral"
+    }
+  ]
+}

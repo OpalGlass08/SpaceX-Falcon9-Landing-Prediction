@@ -1,0 +1,5 @@
+Model,CV_accuracy,Test_accuracy,Best_params
+Decision Tree,0.9028,0.8333,"{'max_depth': 3, 'min_samples_leaf': 3}"
+Logistic Regression,0.8472,0.8333,{'model__C': 0.1}
+SVM,0.875,0.7778,"{'model__C': 1, 'model__kernel': 'rbf'}"
+KNN,0.7917,0.7778,{'model__n_neighbors': 3}
